@@ -49,5 +49,14 @@ public class GUIRAMA extends JFrame {
 		});
 		btnNewButton.setBounds(250, 52, 137, 42);
 		contentPane.add(btnNewButton);
+		
+		JButton btnNewButton_1 = new JButton("Saludo rama");
+		btnNewButton_1.addActionListener(new ActionListener() {
+			public void actionPerformed(ActionEvent e) {
+				JOptionPane.showMessageDialog(null,"Hola desde mi rama");
+			}
+		});
+		btnNewButton_1.setBounds(260, 136, 127, 42);
+		contentPane.add(btnNewButton_1);
 	}
 }
